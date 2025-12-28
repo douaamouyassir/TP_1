@@ -5,7 +5,7 @@ import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Component;
 import org.springframework.beans.factory.annotation.Qualifier;
 
-@Component // annotation pour les parties Spring
+@Component
 public class MetierImpl implements IMetier {
     private IDao dao;
 
